@@ -82,7 +82,7 @@ export default function CalendarTab({ clubId, isOfficer, currentUserId }) {
       await api.createEvent({ 
         ...form, 
         start_time: new Date(form.start_time).toISOString(),
-        end_time: new Date(FormData.end_time).toISOString(),
+        end_time: new Date(form.end_time).toISOString(),
         club: Number(clubId)});
       setForm(EMPTY_FORM);
       setShowForm(false);
